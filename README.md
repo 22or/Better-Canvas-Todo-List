@@ -5,8 +5,6 @@ https://22or.github.io/Better-Canvas-Todo-List
 
 ## Features
 * Nice UI
-* Automatically refreshes
+* Automatically refreshes every 10 minutes
 * Compact view
 * Shows upcoming assignments
-
-> 
