@@ -1,7 +1,7 @@
 import './CourseTodo.css';
 
 function CourseTodo(props) {
-	const months = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nove','Dec'];
+	const months = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
 
 	return (
     <div className="CourseTodo">
